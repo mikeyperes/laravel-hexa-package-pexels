@@ -2,7 +2,6 @@
 
 namespace hexa_package_pexels\Services;
 
-use hexa_core\Models\Setting;
 use hexa_core\Security\Http\OutboundHttpException;
 use hexa_core\Security\Http\OutboundHttpResponse;
 use hexa_core\Security\Http\SafeOutboundHttpClient;
@@ -165,7 +164,7 @@ class PexelsService
 
     private function getApiKey(): ?string
     {
-        return Setting::getValue('pexels_api_key');
+        return app(\hexa_core\Services\CredentialService::class)->get('pexels', 'api_key');
     }
 
     /**
