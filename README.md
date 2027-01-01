@@ -8,7 +8,7 @@ Searches Pexels for stock photos and returns every photo in the same set of fiel
 - Package slug: `pexels`
 - Composer name: `hexawebsystems/laravel-hexa-package-pexels`
 - PHP namespace: `hexa_package_pexels`
-- Version: `2.0.8`
+- Version: `2.0.9`
 - Installed on: Publish
 
 ## Required packages and tools
